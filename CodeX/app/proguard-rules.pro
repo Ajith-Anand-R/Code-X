@@ -1,0 +1,5 @@
+-keep class org.webrtc.** { *; }
+-dontwarn org.webrtc.**
+-keep class org.java_websocket.** { *; }
+-dontwarn org.java_websocket.**
+-keepattributes *Annotation*,Signature,InnerClasses,EnclosingMethod

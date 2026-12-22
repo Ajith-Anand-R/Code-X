@@ -1,0 +1,27 @@
+# Gradle / Kotlin / Android build artifacts
+.gradle/
+.kotlin/
+build/
+**/build/
+local.properties
+.externalNativeBuild/
+.cxx/
+captures/
+
+# Packaged APKs (exceed GitHub 100 MB file size limit; upload to Releases instead)
+dist/*.apk
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+
+# Keystores & local signing
+*.jks
+*.keystore
+
+# Logs / dumps / OS files
+*.log
+*.hprof
+.DS_Store
+Thumbs.db
